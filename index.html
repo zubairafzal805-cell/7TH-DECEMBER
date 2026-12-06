@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+<meta name="theme-color" content="#eee9df">
+<title>A Little Something for Noor</title>
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+<div class="shell">
+ <div class="top"><span>A LITTLE SCRAPBOOK</span><span class="star">✦ &nbsp; FOR NOOR 7 DECEMBER &nbsp; ✦</span></div>
+ <main class="stage">
+  <section class="panel welcome active" id="welcome">
+   <div class="ornament">✿</div><div class="eyebrow">A few pages, a lot of affection</div>
+   <h1>A little book<br><em>for Noor</em></h1>
+   <p class="subtitle">A collection of little moments, warm thoughts and a tiny surprise made just for you.</p>
+   <button class="btn primary" onclick="show('memories')">TURN THE PAGE ♡</button>
+  </section>
+  <section class="panel memories" id="memories">
+   <div class="photo-wrap"><img id="memoryPhoto" src="images/photo-01.jpg" alt="A scrapbook memory"></div>
+   <div class="mem-copy"><div class="tiny" id="memoryCount">MEMORY 01</div><h2 id="memoryTitle">A little world of our own</h2><p id="memoryText">Some moments are small, but somehow they stay with us.</p></div>
+  </section>
+  <section class="panel letter" id="letter">
+   <article class="envelope">
+    <div class="eyebrow">A little note, from the heart</div>
+    <h2>Dear Noorrrooro, 🥹🎀</h2>
+    <p>You know, I'm genuinely glad that life somehow introduced me to you. You're one of those people whose presence makes ordinary days feel a little more special. ✨</p>
+    <p>I hope you never forget how precious you are. Your little talks, your silly moments, your random moods — there's something about all of them that makes you special. 🦋</p>
+    <p>I might not always express it perfectly, but I care about you more than my words can explain. I want to see you happy, achieving your dreams and smiling without a reason. 🥺</p>
+    <p>I hope life treats you gently, gives you countless reasons to smile, and brings all the beautiful things your heart wishes for. 🌷</p>
+    <p>And if there's one thing I wish, it's that life always gives you reasons to smile, and somehow, I get to be a little part of those reasons. 🥹❤️</p>
+    <p class="sign">Stay the way you are, Noorrrooro. You're truly precious. 🫶🏻</p>
+   </article>
+  </section>
+  <section class="panel end" id="end">
+   <div class="gift">🎁</div><div class="eyebrow">One last little thing</div>
+   <h2>There's something<br>waiting for you…</h2>
+   <p>Made with a little extra care, just to make you smile. 👉🏻👈🏻</p>
+   <button class="btn primary" onclick="openSurprise()">OPEN YOUR SURPRISE 💗</button>
+  </section>
+  <section class="panel surprise" id="surprise">
+   <div class="card"><div style="font-size:32px">💗 ✨ 💗</div><div class="eyebrow">A tiny reminder</div>
+    <h2>You're someone's<br>favourite notification. 🥹💗</h2>
+    <p>Never forget how special you are. Keep smiling, Noorrrooro. 🌷🦋</p>
+    <div style="font-size:24px;margin-top:12px">♡ &nbsp; ♡ &nbsp; ♡</div>
+   </div>
+  </section>
+ </main>
+ <div class="nav">
+  <button class="btn" id="back" onclick="prev()" style="display:none">← BACK</button>
+  <span class="counter" id="counter">01 / 04</span>
+  <button class="btn" id="next" onclick="next()">NEXT →</button>
+ </div>
+ <div class="footer">made with care &nbsp; ♡ &nbsp; just for you</div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
